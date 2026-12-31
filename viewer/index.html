@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DarkHorizon</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <aside>
+    <header>
+      <p class="kicker">RPG animation pack</p>
+      <h1>DarkHorizon</h1>
+      <p class="sub" id="packMeta">30 fps · humanoid rig</p>
+    </header>
+    <label class="search">
+      <span>Αναζήτηση</span>
+      <input id="search" type="search" placeholder="Idle, Attack, Bow..." />
+    </label>
+    <div id="cats"></div>
+  </aside>
+  <main>
+    <canvas id="view"></canvas>
+    <div class="hud">
+      <div>
+        <strong id="clipName">Idle</strong>
+        <span id="clipMeta">Base Move</span>
+      </div>
+      <div class="controls">
+        <button id="play" type="button">Pause</button>
+        <label>Ταχύτητα <input id="speed" type="range" min="0.2" max="2" step="0.05" value="1" /></label>
+        <label><input id="loop" type="checkbox" checked /> Loop</label>
+        <label>Όπλο
+          <select id="weapon">
+            <option value="auto">Αυτόματο</option>
+            <option value="none">Κανένα</option>
+            <option value="sword">Σπαθί</option>
+            <option value="greatsword">Μεγάλο σπαθί</option>
+            <option value="bow">Τόξο</option>
+            <option value="spear">Δόρυ</option>
+            <option value="dual">Διπλές λεπίδες</option>
+            <option value="shield">Ασπίδα + σπαθί</option>
+            <option value="staff">Ραβδί</option>
+            <option value="torch">Πυρσός / φανάρι</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </main>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="./app.js?v=1"></script>
+</body>
+</html>
