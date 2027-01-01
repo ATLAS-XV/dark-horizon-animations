@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later
 """Read-only motion checker for the DarkHorizon pack.
 
 Inspects every catalog clip in source/DarkHorizon.blend and writes a report.
