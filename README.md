@@ -2,6 +2,8 @@
 
 118 RPG animations for a humanoid character: movement, sword, greatsword, dual blades, spear, bow, shield, magic, torch, lantern, hits, deaths, NPC and enemy clips.
 
+**[Play every clip in your browser](https://darkhorizonproject.com/animations/)**, on [DarkHorizon Project](https://darkhorizonproject.com/).
+
 **Free for any use.** Everything made for this pack is released under [CC0 1.0](LICENSE): use it, change it, sell what you make with it. No credit needed. The one Blender script, `src/check_motion.py`, may also be used under the [GNU GPL 3 or later](LICENSES/GPL-3.0-or-later.txt).
 
 The motion is built on the CC0 Quaternius animation libraries, retargeted to the female mannequin and arranged into gameplay clips.
